@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy — Royal Bed Room Hidden Object</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --ink: #0d0a0c;
+            --burgundy: #1a1118;
+            --panel: #221820;
+            --gold: #c6a24a;
+            --gold-soft: rgba(198, 162, 74, 0.45);
+            --parchment: #ebe4d8;
+            --muted: rgba(235, 228, 216, 0.82);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Crimson Pro', Georgia, serif;
+            background: var(--ink);
+            color: var(--muted);
+            min-height: 100vh;
+            line-height: 1.75;
+        }
+
+        .drape {
+            position: fixed;
+            inset: 0;
+            background:
+                linear-gradient(90deg, rgba(0, 0, 0, 0.35) 0%, transparent 18%, transparent 82%, rgba(0, 0, 0, 0.35) 100%),
+                linear-gradient(180deg, #181016 0%, var(--ink) 100%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .inner {
+            position: relative;
+            z-index: 1;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px 56px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--gold-soft);
+        }
+
+        .seal {
+            display: inline-block;
+            width: 48px;
+            height: 48px;
+            line-height: 48px;
+            text-align: center;
+            font-size: 1.4rem;
+            border: 1px solid var(--gold-soft);
+            border-radius: 50%;
+            margin-bottom: 16px;
+            color: var(--gold);
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+            color: var(--parchment);
+            letter-spacing: 0.08em;
+        }
+
+        .sub {
+            font-family: 'Cinzel', serif;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-top: 10px;
+        }
+
+        .date {
+            font-size: 0.95rem;
+            color: rgba(235, 228, 216, 0.6);
+            margin-top: 14px;
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        section h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 14px;
+        }
+
+        section p + p {
+            margin-top: 12px;
+        }
+
+        .note {
+            margin-top: 18px;
+            padding: 16px 18px;
+            background: rgba(26, 17, 24, 0.85);
+            border-left: 3px solid var(--gold);
+            font-size: 0.98rem;
+        }
+
+        .note strong {
+            color: var(--parchment);
+        }
+
+        .card {
+            background: var(--panel);
+            border: 1px solid var(--gold-soft);
+            padding: 20px 20px 22px;
+            margin-top: 16px;
+        }
+
+        .card p {
+            margin: 0;
+        }
+
+        .card p + p {
+            margin-top: 10px;
+        }
+
+        ul.tidy {
+            margin-top: 12px;
+            padding-left: 1.1em;
+        }
+
+        ul.tidy li {
+            margin-bottom: 8px;
+        }
+
+        .back {
+            margin-top: 44px;
+            text-align: center;
+            font-family: 'Cinzel', serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+        }
+
+        .back a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .back a:hover {
+            color: var(--parchment);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="drape" aria-hidden="true"></div>
+    <div class="inner">
+        <header>
+            <p class="seal" aria-hidden="true">◇</p>
+            <h1>Privacy for Royal Bed Room</h1>
+            <p class="sub">Hidden Object</p>
+            <p class="date">In effect: April 27, 2026</p>
+        </header>
+
+        <section id="summary">
+            <h2>Plain summary</h2>
+            <p>
+                This game is a casual hidden-object experience distributed through the App Store. The policy below explains, in clear language, what kind of information may be involved when you install and play—and how the mobile platform fits into that picture. It is written for the same product described on the App Store as <em>Royal Bed Room Hidden Object</em>.
+            </p>
+        </section>
+
+        <section id="labels">
+            <h2>Store disclosure</h2>
+            <p>
+                The App Store can show a privacy “nutrition label” for the app. Where that label states that <strong>no data is collected</strong> by the application for developer analytics or similar categories, you should treat the live listing as the up-to-date statement for the build you are about to install, since labels may change with new releases.
+            </p>
+        </section>
+
+        <section id="device">
+            <h2>Data that may stay on your device</h2>
+            <p>
+                Puzzle games often save progress, preferences, and similar details <strong>locally</strong> so a session can continue after you close the app. That data ordinarily remains on the device unless a separate system feature (for example, encrypted device backup) copies it according to settings you control.
+            </p>
+            <div class="card">
+                <p><strong>Typical on-device items:</strong></p>
+                <ul class="tidy">
+                    <li>Level or scene progress, unlocked content, and basic settings such as sound.</li>
+                    <li>Optional scores or achievements that tie into platform features (see below), where enabled.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="apple">
+            <h2>Apple, Game Center, and the App Store</h2>
+            <p>
+                Downloading, updating, and license handling use Apple’s services. <strong>Game Center</strong> (including leaderboards, if offered) is an Apple system; whether it is active depends on the player’s device settings. Advertising, if present in a build, may be subject to <strong>Apple’s advertising and privacy tools</strong> and to choices you set at the system level, such as limiting ad tracking.
+            </p>
+            <p>Those systems are not described in full here; their terms and controls live with the platform and may change over time.</p>
+        </section>
+
+        <section id="minors">
+            <h2>Age and families</h2>
+            <p>
+                The title is offered with a low age band on the store, but <strong>parents and guardians</strong> remain the best guide for when a child should use a device, enable purchases, or use online features. Use Screen Time, Family Sharing, and other Apple controls as needed.
+            </p>
+        </section>
+
+        <section id="changes">
+            <h2>Changes to this text</h2>
+            <p>
+                The overview may be updated when the game or store requirements change. The <strong>in effect</strong> date at the top will be revised when material edits are made. This page is not a substitute for the App Store’s own legal terms or for Apple’s policies governing accounts and the marketplace.
+            </p>
+        </section>
+
+        <p class="note">
+            <strong>Reminder.</strong> This file is a general description for players. It does not collect information from you, and it does not replace the privacy summary shown on the official App Store product page for the installed version of the app.
+        </p>
+
+        <p class="back">
+            <a href="index.html">← Return to the game page</a>
+        </p>
+    </div>
+</body>
+
+</html>
